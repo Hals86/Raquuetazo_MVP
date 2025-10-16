@@ -1,0 +1,6 @@
+Each service should:
+
+Handle communication with Supabase (fetch, insert, update)
+
+Return clean data to components
+This keeps your React UI simple and declarative.
